@@ -189,7 +189,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun toggleAdmin() {
-        val dpm = getSystemService(Context.DEVICE_ADMIN_SERVICE) as DevicePolicyManager
+        val dpm = getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
         val comp = ComponentName(this, AdminReceiver::class.java)
         if (dpm.isAdminActive(comp)) {
             dpm.removeActiveAdmin(comp)
@@ -230,7 +230,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun isAdminActive(): Boolean {
-        val dpm = getSystemService(Context.DEVICE_ADMIN_SERVICE) as DevicePolicyManager
+        val dpm = getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
         return dpm.isAdminActive(ComponentName(this, AdminReceiver::class.java))
     }
 
