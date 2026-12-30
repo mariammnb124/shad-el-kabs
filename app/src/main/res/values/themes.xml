@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Waqti" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/sage</item>
+        <item name="colorPrimaryDark">@color/sage_dark</item>
+        <item name="colorAccent">@color/terracotta</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_soft</item>
+    </style>
+</resources>

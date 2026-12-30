@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sage">#A3B18A</color>
+    <color name="sage_dark">#7C8B63</color>
+    <color name="terracotta">#D4A373</color>
+    <color name="cream">#F5F3EE</color>
+    <color name="ink">#3D3A34</color>
+    <color name="ink_soft">#6B665C</color>
+    <color name="ok">#4F7A45</color>
+    <color name="miss">#B3552F</color>
+</resources>

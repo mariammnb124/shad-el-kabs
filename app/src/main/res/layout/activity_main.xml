@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/ink"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/stateText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/state_off"
+            android:textColor="@color/sage_dark"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/usageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@color/cream"
+            android:textColor="@color/ink_soft"
+            android:textSize="15sp" />
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/section_permissions" />
+
+        <LinearLayout style="@style/PermRow">
+            <TextView
+                android:id="@+id/permUsageStatus"
+                style="@style/PermStatus"
+                android:text="✗" />
+            <TextView
+                style="@style/PermLabel"
+                android:text="@string/perm_usage" />
+            <Button
+                android:id="@+id/permUsageBtn"
+                style="@style/PermButton"
+                android:text="@string/open" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PermRow">
+            <TextView
+                android:id="@+id/permOverlayStatus"
+                style="@style/PermStatus"
+                android:text="✗" />
+            <TextView
+                style="@style/PermLabel"
+                android:text="@string/perm_overlay" />
+            <Button
+                android:id="@+id/permOverlayBtn"
+                style="@style/PermButton"
+                android:text="@string/open" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PermRow">
+            <TextView
+                android:id="@+id/permAccessStatus"
+                style="@style/PermStatus"
+                android:text="✗" />
+            <TextView
+                style="@style/PermLabel"
+                android:text="@string/perm_access" />
+            <Button
+                android:id="@+id/permAccessBtn"
+                style="@style/PermButton"
+                android:text="@string/open" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PermRow">
+            <TextView
+                android:id="@+id/permAdminStatus"
+                style="@style/PermStatus"
+                android:text="✗" />
+            <TextView
+                style="@style/PermLabel"
+                android:text="@string/perm_admin" />
+            <Button
+                android:id="@+id/permAdminBtn"
+                style="@style/PermButton"
+                android:text="@string/open" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/PermRow">
+            <TextView
+                android:id="@+id/permBatteryStatus"
+                style="@style/PermStatus"
+                android:text="✗" />
+            <TextView
+                style="@style/PermLabel"
+                android:text="@string/perm_battery" />
+            <Button
+                android:id="@+id/permBatteryBtn"
+                style="@style/PermButton"
+                android:text="@string/open" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/section_limits" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_limit_hours" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/limitHours"
+                style="@style/NumberField"
+                android:hint="@string/hint_number"
+                android:inputType="number" />
+
+            <TextView
+                style="@style/PermLabel"
+                android:text="@string/label_limit_minutes" />
+
+            <EditText
+                android:id="@+id/limitMinutes"
+                style="@style/NumberField"
+                android:hint="@string/hint_number"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_lock_at" />
+
+        <EditText
+            android:id="@+id/lockAt"
+            style="@style/TextField"
+            android:hint="@string/hint_time"
+            android:inputType="text" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_unlock_at" />
+
+        <EditText
+            android:id="@+id/unlockAt"
+            style="@style/TextField"
+            android:hint="@string/hint_time"
+            android:inputType="text" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_rest_interval" />
+
+        <EditText
+            android:id="@+id/restInterval"
+            style="@style/TextField"
+            android:hint="@string/hint_number"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_rest_seconds" />
+
+        <EditText
+            android:id="@+id/restSeconds"
+            style="@style/TextField"
+            android:hint="@string/hint_number"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/section_essentials" />
+
+        <TextView
+            android:id="@+id/essentialsCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/ink_soft"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/essentialsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/essentials_button" />
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="@color/sage"
+            android:text="@string/save"
+            android:textColor="@color/ink" />
+
+        <Button
+            android:id="@+id/toggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/terracotta"
+            android:text="@string/start"
+            android:textColor="@color/ink" />
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/section_remote" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/pairing_label"
+            android:textColor="@color/ink_soft"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/pairingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/ink"
+            android:textIsSelectable="true"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/remoteNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/ink_soft"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/syncStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/ink_soft"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/syncButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/sync_button" />
+
+        <TextView
+            android:id="@+id/notice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/notice"
+            android:textColor="@color/ink_soft"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

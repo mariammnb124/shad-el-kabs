@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شد الكبس</string>
+    <string name="notif_channel">مراقبة الوقت</string>
+    <string name="notif_text">شد الكبس بيحسب وقتك ويطبّق الحدود</string>
+
+    <string name="state_on">الحماية شغالة</string>
+    <string name="state_off">الحماية واقفة</string>
+    <string name="usage_today">استهلكت النهاردة %1$d دقيقة من غير الأساسيات، والحد %2$d دقيقة</string>
+
+    <string name="section_permissions">الأذونات</string>
+    <string name="perm_usage">إذن قراءة الاستخدام</string>
+    <string name="perm_overlay">الرسم فوق الأبلكيشنز</string>
+    <string name="perm_access">خدمة إمكانية الوصول</string>
+    <string name="perm_admin">مسؤول الجهاز (يمنع الإلغاء وقت القفل)</string>
+    <string name="perm_battery">استثناء من توفير البطارية</string>
+    <string name="open">افتح</string>
+
+    <string name="section_limits">الحدود</string>
+    <string name="label_limit_hours">حد الاستخدام اليومي — ساعات</string>
+    <string name="label_limit_minutes">دقايق</string>
+    <string name="label_lock_at">القفل الساعة (مثال 22:30)</string>
+    <string name="label_unlock_at">الفتح الساعة (مثال 07:00)</string>
+    <string name="label_rest_interval">استراحة العين كل كام دقيقة (0 = مقفولة)</string>
+    <string name="label_rest_seconds">مدة الاستراحة بالثواني</string>
+    <string name="hint_time">22:30</string>
+    <string name="hint_number">0</string>
+
+    <string name="section_essentials">الأساسيات</string>
+    <string name="essentials_button">اختاري الأبلكيشنز اللي تفضل شغالة</string>
+    <string name="essentials_count">مختارة: %1$d أبلكيشن</string>
+
+    <string name="section_remote">التحكم عن بعد</string>
+    <string name="pairing_label">كود الجهاز (اكتبيه في صفحة التحكم):</string>
+    <string name="sync_never">لسه ما اتزامنش مع صفحة التحكم</string>
+    <string name="sync_last">آخر مزامنة %1$s — النتيجة: %2$s</string>
+    <string name="remote_note_on">الحدود بقت متظبطة من صفحة التحكم، والتعديل من هنا مقفول.</string>
+    <string name="remote_note_off">لسه مفيش حد متحكم عن بعد. الإعدادات من هنا شغالة.</string>
+    <string name="sync_button">زامني مع صفحة التحكم دلشد الكبس</string>
+    <string name="syncing">بزامن…</string>
+    <string name="sync_result">نتيجة المزامنة: %1$s</string>
+
+    <string name="save">حفظ الإعدادات</string>
+    <string name="start">شغّلي الحماية</string>
+    <string name="stop">وقفي الحماية</string>
+    <string name="stop_locked">الإيقاف من صفحة التحكم</string>
+    <string name="saved">اتحفظ</string>
+    <string name="started">الحماية اشتغلت</string>
+    <string name="stopped">الحماية وقفت</string>
+    <string name="bad_time">الوقت لازم يكون بالشكل 22:30</string>
+    <string name="cant_open">مش قادر أفتح الشاشة دي على تليفونك</string>
+    <string name="admin_off">اتشال مسؤول الجهاز</string>
+    <string name="admin_explain">عشان محدش يقدر يلغي تسطيب شد الكبس وهو مقفول. تقدر تشيله في أي وقت.</string>
+    <string name="battery_ok">التطبيق مستثنى من توفير البطارية</string>
+
+    <string name="notice">شد الكبس مش قفل كامل للنظام. هو بيقفل الأبلكيشنز اللي مش في الأساسيات وبيغطي الشاشة، وبيسيب المكالمات والكاميرا والطوارئ شغالة دايمًا. مش بيقفل الإعدادات ولا شاشة القفل، ولو التطبيق نفسه اتوقف من إعدادات النظام الحماية بتقف معاه.</string>
+
+    <string name="lock_title">شد الكبس</string>
+    <string name="lock_limit">خلّصت حد الاستخدام النهاردة (%1$d ساعة و%2$d دقيقة).</string>
+    <string name="lock_window">دلشد الكبس وقت القفل. هيفتح تاني الساعة %1$s.</string>
+    <string name="lock_generic">الوقت مقفول دلشد الكبس.</string>
+    <string name="lock_hint">الأبلكيشنز الأساسية والمكالمات شغالة. اقفلي الشاشة وارتاحي شوية.</string>
+
+    <string name="rest_title">رتّحي عينك</string>
+    <string name="rest_hint">بصّي على حاجة بعيدة لحد ما العدّاد يخلص</string>
+
+    <string name="accessibility_description">شد الكبس بيستخدم الخدمة دي عشان يعرف الأبلكيشن اللي قدامك ويقفله لما الحد يخلص. مابيقراش أي حاجة على الشاشة ومابيبعتش حاجة لأي حد.</string>
+
+    <string name="apps_title">الأساسيات</string>
+    <string name="apps_search">دوّري على أبلكيشن…</string>
+    <string name="apps_save">حفظ</string>
+    <string name="apps_note">أي أبلكيشن مش مختار هنا بيتقفل لما الحد يخلص أو الساعة تعدّي. المكالمات والطوارئ مسموحة دايمًا.</string>
+</resources>
